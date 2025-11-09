@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>실시간 채팅방</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <h1>실시간 채팅방</h1>
+            <div class="user-info">
+                <span id="userDisplay"></span>
+            </div>
+        </div>
+
+        <!-- 사용자명 입력 모달 -->
+        <div id="usernameModal" class="modal">
+            <div class="modal-content">
+                <h2>채팅방 입장</h2>
+                <p>사용하실 닉네임을 입력해주세요</p>
+                <input type="text" id="usernameInput" placeholder="닉네임" maxlength="20">
+                <button id="enterChat">입장하기</button>
+            </div>
+        </div>
+
+        <!-- 채팅 메시지 영역 -->
+        <div class="chat-messages" id="chatMessages">
+            <div class="loading">메시지를 불러오는 중...</div>
+        </div>
+
+        <!-- 메시지 입력 영역 -->
+        <div class="chat-input">
+            <input
+                type="text"
+                id="messageInput"
+                placeholder="메시지를 입력하세요..."
+                maxlength="500"
+                disabled
+            >
+            <button id="sendButton" disabled>전송</button>
+        </div>
+
+        <div class="chat-footer">
+            <small>
+                <span id="onlineUsers">접속자: 1</span> |
+                <span id="messageCount">메시지: 0</span>
+            </small>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
